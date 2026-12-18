@@ -1,0 +1,16 @@
+{
+  "name": "darkstick",
+  "version": "0.2.0",
+  "description": "DARKSTICK - Dark fantasy stickman dövüş oyunu",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "npx --yes @electron/packager . DARKSTICK --platform=win32 --arch=x64 --out=dist --overwrite --ignore=\"^/(dist|node_modules/\\.cache)\""
+  },
+  "devDependencies": {
+    "electron": "^33.4.11"
+  },
+  "allowScripts": {
+    "electron@33.4.11": true
+  }
+}
